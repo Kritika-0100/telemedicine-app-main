@@ -1,0 +1,24 @@
+.banner {
+  background-image: url("/assets/banner.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.exploreDoctorsBtn {
+  background: linear-gradient(180deg, #4f94fc 0%, #035fe9 100%);
+  color: #f8f8f8;
+  border: #0056b1;
+  border-radius: 0.6rem;
+}
+.exploreDoctorsBtn:hover {
+  background: linear-gradient(180deg, #2c68c1 0%, #04347b 100%);
+  color: #f8f8f8;
+  transition: background-color 0.3s ease;
+}
+
+.getMatchedBtn{
+  background-color: #ffffff;
+}
+.getMatchedBtn:hover {
+  transform: scale(1.05);
+}

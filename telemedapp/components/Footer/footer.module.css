@@ -1,0 +1,8 @@
+.img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.img:hover{
+    transform: scale(1.05);
+}
